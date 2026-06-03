@@ -9,6 +9,8 @@ class student:
         if 2.0 <= grade <= 3.0:
             self.grades.append(grade)
     def get_avg_grade(self) -> float:
+        if len(self.grades) == 0:
+            return 0.0
         return sum(self.grades) / len(self.grades)
     def to_string(self) -> str:
         return f"{self.firstname} {self.lastname}, rok urodzenia:{self.birth_day}, średnia ocen:{self.get_avg_grade()}"
